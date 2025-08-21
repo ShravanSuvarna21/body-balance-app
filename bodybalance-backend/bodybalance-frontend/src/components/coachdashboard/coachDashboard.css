@@ -1,0 +1,261 @@
+/* ===== CoachDashboard Specific Styles ===== */
+
+/* Content wrapper */
+.coach-content {
+  padding: 2rem;
+  background-color: #f8fafc; /* light neutral bg */
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Optional card styling */
+.coach-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.fixed-sidebar {
+  background-color: #1a2634; /* Slightly different from Admin */
+}
+.coach-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 12px rgba(0, 123, 255, 0.15);
+}
+
+/* Optional heading with gradient */
+.text-gradient-coach-heading {
+  background: linear-gradient(to right, #38bdf8, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn ease 1.2s forwards;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.my-profile-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: transparent; /* let background image show */
+}
+
+.profile-glass-card {
+  background: rgba(25, 25, 25, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 1rem;
+  padding: 2.5rem 3rem;
+  color: #f8f9fa;
+  width: 100%;
+  max-width: 700px; /* wider card */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  animation: fadeInUp 0.8s ease;
+  text-align: left;
+}
+
+
+.profile-details p {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.profile-glass-card h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #444;
+  margin: 1rem 0 1.5rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Additional modern styling */
+.modern-table th, .modern-table td {
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+.modern-table th {
+  background-color: #0f172a; /* deep navy for header */
+  color: #38bdf8;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.modern-table tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.modern-table tbody tr:hover {
+  background-color: rgba(59, 130, 246, 0.15);
+}
+
+.btn-sm {
+  font-size: 0.8rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.card {
+  min-width: 280px;
+  flex-shrink: 0;
+}
+
+
+
+
+
+
+
+
+
+
+/* Input and Select Focus Effects */
+select.form-select-sm:focus,
+input.form-control-sm:focus,
+textarea.form-control-sm:focus {
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.6);
+  border-color: #0d6efd;
+  outline: none;
+}
+
+/* Input and Select Hover Effects */
+select.form-select-sm:hover,
+input.form-control-sm:hover,
+textarea.form-control-sm:hover {
+  box-shadow: 0 0 6px rgba(13, 110, 253, 0.4);
+  border-color: #0d6efd;
+}
+
+/* Vertically center labels */
+.mb-3.row.align-items-center > label,
+.mb-4.row.align-items-center > label {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+/* Workout Container Base Styling */
+.create-workout-container {
+  max-width: 720px;
+  width: 100%;
+  background: linear-gradient(135deg, #2c2f33 0%, #000000 100%);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Workout Container Hover Effect */
+.create-workout-container:hover {
+  box-shadow: 0 0 15px 4px rgba(19, 106, 138, 0.7);
+}
+
+/* Workout Title Bar */
+.create-workout-title {
+  background: linear-gradient(135deg, #136a8a 0%, #0f5266 100%);
+  border-bottom: 2px solid #0f5266;
+  color: white;
+  font-weight: 600;
+  font-size: 1.4rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Make the timeline container wider and add left border */
+.timeline-container {
+  max-width: 100%;       /* fill full width inside parent */
+  padding: 1.5rem;
+  margin-top: 1rem;
+  border-left: 4px solid #38bdf8; /* bright blue vertical line */
+  border-radius: 0 12px 12px 0;   /* rounded corners on right side */
+  background: linear-gradient(to right, #1e293b, #0f172a);
+  box-shadow: 0 3px 12px rgba(56, 189, 248, 0.1);
+}
+
+/* Timeline card inside container, bigger padding and rounded */
+
+/* Timeline workout cards inside each client section */
+.timeline-card {
+  background-color: #000; /* deep black for contrast */
+  border: 1px solid #0dcaf0;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.2rem;
+  color: #f8fafc;
+  font-size: 1rem;
+  box-shadow: 0 0 10px rgba(13, 202, 240, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timeline-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 12px rgba(13, 202, 240, 0.3);
+}
+
+/* Exercise row layout */
+.exercise-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  font-size: 1rem;
+  border-bottom: 1px dashed #2c2c2c;
+}
+
+/* Remove border for last item */
+.exercise-row:last-child {
+  border-bottom: none;
+}
+
+/* Notes inside workout */
+.timeline-notes {
+  margin-top: 0.8rem;
+  background-color: transparent;
+  color: #f8fafc;
+  font-size: 0.95rem;
+  font-style: italic;
+  border-left: 3px solid #0dcaf0;
+  padding-left: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Optional icon next to notes */
+.timeline-notes::before {
+  content: '📄';
+  font-size: 1rem;
+}
+.white-placeholder::placeholder {
+  color: white !important;
+  opacity: 0.8;
+}

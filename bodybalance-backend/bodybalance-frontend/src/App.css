@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Root container styling */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Logo animation & hover effect */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Cards and docs */
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Page background with animation */
+.page-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0f172a);
+  background-size: 400% 400%;
+  animation: bg-animation 15s ease infinite;
+}
+
+@keyframes bg-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Gradient text and buttons */
+.gradient-text {
+  background: linear-gradient(90deg, #00c6ff, #ff0080);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-btn {
+  background: linear-gradient(90deg, #00c6ff, #ff0080);
+  color: white;
+  border: none;
+  transition: opacity 0.3s ease;
+}
+
+.gradient-btn:hover {
+  opacity: 0.9;
+}
+
+/* Toast styles */
+.my-toast-success-dark {
+  background-color: #1f2937 !important;
+  color: #a7f3d0 !important;
+  border-left: 4px solid #10b981 !important;
+}
+
+.my-toast {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border-left: 4px solid #3b82f6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.my-toast-light {
+  background-color: #f1f5f9 !important;
+  color: #1e293b !important;
+  border-left: 4px solid #0ea5e9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.my-toast-client {
+  background-color: #ecfdf5 !important;
+  color: #064e3b !important;
+  border-left: 4px solid #10b981;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Form container design */
+.form-container {
+  background: linear-gradient(to bottom right, #1f2937, #0f172a);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  color: white;
+}
+
+/* Input and select styles */
+.form-input input,
+.form-input select,
+.form-input textarea {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.form-input input::placeholder,
+.form-input textarea::placeholder {
+  color: #cbd5e1;
+}
+
+.form-input select option {
+  color: black;
+}
+
+/* Focus style for form controls */
+.form-input input:focus,
+.form-input select:focus,
+.form-input textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 204, 255, 0.4);
+  border-color: #00c6ff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Label styling */
+.form-label {
+  font-weight: 600;
+  color: #cbd5e1;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+/* Autofill fix for Chrome */
+input:-webkit-autofill {
+  box-shadow: 0 0 0px 1000px rgba(255, 255, 255, 0.05) inset !important;
+  -webkit-text-fill-color: white !important;
+}
+
+/* Generic form-control styling */
+.form-control {
+  background-color: #2b2b3c;
+  color: white;
+  border: 1px solid #555;
+  transition: 0.3s ease;
+}
+
+.form-control:focus {
+  background-color: #3b3b4f;
+  border-color: #00bcd4;
+  box-shadow: 0 0 5px rgba(0, 188, 212, 0.6);
+  color: white;
+}
+
+/* Optional: margin tweaks */
+.mt-1 {
+  margin-top: -1.75rem !important;
+}
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill {
+  box-shadow: 0 0 0px 1000px rgba(255, 255, 255, 0.05) inset !important;
+  -webkit-text-fill-color: #f1f5f9 !important; /* light gray text */
+  caret-color: #ffffff !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
